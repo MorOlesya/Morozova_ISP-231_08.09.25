@@ -218,32 +218,32 @@ namespace Program
     Console.WriteLine($"Персонаж {class_weapon} не найден");
 }
 
-//Задание 12
-Console.WriteLine();
-Console.WriteLine("Задание 12");
-Console.Write("Введите число 1: ");
-int num1_12 = int.Parse(Console.ReadLine());
-Console.Write("Введите число 2: ");
-int num2_12 = int.Parse(Console.ReadLine());
-Console.Write("Введите число 3: ");
-int num3_12 = int.Parse(Console.ReadLine());
-int sum_positive_numbers = 0;
-if (num1_12 > 0)
-{
-    sum_positive_numbers += num1_12;
-}
-if (num2_12 > 0)
-{
-    sum_positive_numbers += num2_12;
-}
-if (num3_12 > 0)
-{
-    sum_positive_numbers += num3_12;
-}
-Console.WriteLine($"Сумма положительных чисел равна {sum_positive_numbers}");
+            //Задание 12
+            Console.WriteLine();
+            Console.WriteLine("Задание 12");
+            Console.Write("Введите число 1: ");
+            int num1_12 = int.Parse(Console.ReadLine());
+            Console.Write("Введите число 2: ");
+            int num2_12 = int.Parse(Console.ReadLine());
+            Console.Write("Введите число 3: ");
+            int num3_12 = int.Parse(Console.ReadLine());
+            int sum_positive_numbers = 0;
+            if (num1_12 > 0)
+            {
+                sum_positive_numbers += num1_12;
+            }
+            if (num2_12 > 0)
+            {
+                sum_positive_numbers += num2_12;
+            }
+            if (num3_12 > 0)
+            {
+                sum_positive_numbers += num3_12;
+            }
+            Console.WriteLine($"Сумма положительных чисел равна {sum_positive_numbers}");
 
-//Задание 13
-Console.WriteLine();
+            //Задание 13
+            Console.WriteLine();
             Console.WriteLine("Задание 13");
             Console.WriteLine("Вы — отважный искатель приключений, отправившийся в Темный Лабиринт, \r\nчтобы найти легендарного Dungeon Master’а. Вам предстоит пройти через несколько \r\nкомнат, каждая из которых может иметь свои опасности и сокровища.");
             Console.WriteLine("Вы стоите перед первой дверью. Перед вами два пути:");
