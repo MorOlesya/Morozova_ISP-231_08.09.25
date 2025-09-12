@@ -200,11 +200,11 @@ namespace Program
 
             //Задание 11
             Console.WriteLine();
-    Console.WriteLine("Задание 11");
+            Console.WriteLine("Задание 11");
             Console.Write("Выберите класс персонажа (воин, маг, разбойник, паладин, варвар, охотник, друид, жрец): ");
             string class_weapon = Console.ReadLine();
-    string[] close_combat = ["воин", "разбойник", "варвар", "друид"];
-    string[] distant_combat = ["маг", "паладин", "жрец", "охотник"];
+            string[] close_combat = ["воин", "разбойник", "варвар", "друид"];
+            string[] distant_combat = ["маг", "паладин", "жрец", "охотник"];
             if (close_combat.Contains(class_weapon.ToLower()))
             {
                 Console.WriteLine($"Персонаж {class_weapon} - ближний бой");
@@ -214,9 +214,9 @@ namespace Program
                 Console.WriteLine($"Персонаж {class_weapon} - дальний бой");
             }
             else
-{
-    Console.WriteLine($"Персонаж {class_weapon} не найден");
-}
+            {
+            Console.WriteLine($"Персонаж {class_weapon} не найден");
+            }
 
             //Задание 12
             Console.WriteLine();
